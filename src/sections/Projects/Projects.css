@@ -1,0 +1,73 @@
+.projects {
+  padding: 120px 8%;
+  background: #000;
+  color: white;
+}
+
+.projects h2 {
+  font-size: 3rem;
+  margin-bottom: 50px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 20px;
+  padding: 30px;
+
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #444;
+}
+
+.project-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.project-card p {
+  color: #b3b3b3;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.project-card span {
+  display: block;
+  margin-bottom: 25px;
+  color: #888;
+}
+
+.project-links {
+  display: flex;
+  gap: 20px;
+}
+
+.project-links a {
+  padding: 10px 18px;
+  border: 1px solid #333;
+  border-radius: 8px;
+
+  color: white;
+  text-decoration: none;
+}
+
+.project-links a:hover {
+  background: white;
+  color: black;
+}
+@media (max-width: 768px) {
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+}

@@ -1,0 +1,14 @@
+.about {
+  padding: 120px 8%;
+}
+
+.about h2 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+.about p {
+  max-width: 800px;
+  line-height: 2;
+  margin-bottom: 20px;
+}
